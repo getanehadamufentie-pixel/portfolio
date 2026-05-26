@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getaneh Adamu - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="theme-toggle">
+                    <button id="themeToggle" aria-label="Toggle dark/light mode">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                </div>
+                <img src="1000006321.png" alt="Getaneh Adamu" class="profile-photo">
+                <div>
+                    <h1>I am Getaneh Adamu</h1>
+                    <p><strong>Web Developer & Designer</strong></p>
+                    <p class="header-email">
+                        <a href="#" id="headerEmailLink">
+                            <img src="https://img.icons8.com/color/24/000000/gmail.png" alt="Email">
+                            <span>getanehadamufentie@gmail.com</span>
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="academic-status">
+        <div class="container">
+            <h2>Academic Status</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3><img src="https://img.icons8.com/color/24/000000/education.png" alt="Education"> Current
+                        Status</h3>
+                    <p>Bachelor of degree in Information Systems</p>
+                    <p>Studying at Bahir Dar University</p>
+                </div>
+                <div class="card">
+                    <h3><img src="https://img.icons8.com/color/24/000000/book.png" alt="Coursework"> Relevant
+                        Coursework</h3>
+                    <p>Data Structures, Algorithms, Web Development, Database Systems</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="projects">
+        <div class="container">
+            <h2>Projects & Work</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3><img src="https://img.icons8.com/color/24/000000/project.png" alt="Project"> Project One:
+                        Intern-Bridge</h3>
+                    <p>A web application designed to connect university students with local companies for internship
+                        opportunities. It automates resume screening, application management, and communication between
+                        candidates and employers.</p>
+                    <p><strong>Technologies:</strong> React, Node.js, Express, MongoDB</p>
+                </div>
+                <div class="card">
+                    <h3><img src="https://img.icons8.com/color/24/000000/university.png" alt="University"> Project
+                        Two: Bahir Dar University student clearance Systems</h3>
+                    <p>A digitized clearance portal designed for Bahir Dar University to process student graduation and students clearerd the University
+                        clearances online. It replaces manual paperwork by linking departments, library, sports, and
+                        registrar offices for digital approval workflows.</p>
+                    <p><strong>Technologies:</strong> React, Node.js, Express, MySQL</p>
+                </div>
+                <div class="card">
+                    <h3><img src="https://img.icons8.com/color/24/000000/web.png" alt="Web"> Project Three:
+                        Portfolio Redesign</h3>
+                    <p>Personal portfolio website showcasing projects and skills with modern UI/UX principles.</p>
+                    <p><strong>Technologies:</strong> HTML, CSS3, JavaScript</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="social-media">
+        <div class="container">
+            <h2>Connect With Me</h2>
+            <div class="social-media">
+                <a href="https://t.me/yourtelegram" target="_blank">
+                    <img src="https://img.icons8.com/color/48/000000/telegram-app.png" alt="Telegram">
+                    <span>Telegram</span>
+                </a>
+                <a href="https://facebook.com/yourfacebook" target="_blank">
+                    <img src="https://img.icons8.com/color/48/000000/facebook-new.png" alt="Facebook">
+                    <span>Facebook</span>
+                </a>
+                <a href="https://linkedin.com/in/yourlinkedin" target="_blank">
+                    <img src="https://img.icons8.com/color/48/000000/linkedin.png" alt="LinkedIn">
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://instagram.com/yourinstagram" target="_blank">
+                    <img src="https://img.icons8.com/color/48/000000/instagram-new.png" alt="Instagram">
+                    <span>Instagram</span>
+                </a>
+                <a href="#" id="emailLink">
+                    <img src="https://img.icons8.com/color/48/000000/gmail.png" alt="Email">
+                    <span>getanehadamufentie@gmail.com</span>
+                </a>
+            </div>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="Your Email">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Your Message"></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="file-upload-label" for="file-upload">
+                        <img src="https://img.icons8.com/color/24/000000/attach.png" alt="Attach">
+                        <span>Attach File (Optional)</span>
+                    </label>
+                    <input type="file" id="file-upload" name="file-upload" style="display: none;">
+                    <div id="file-name" class="file-name-display">No file chosen</div>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <p class="copyright">&copy; 2026 Getaneh Adamu. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
